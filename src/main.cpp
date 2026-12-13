@@ -3,9 +3,7 @@
 // Animated face / clock / weather / forecast desk companion
 // ==================================================
 // watch complete making video from here, please subscribe and support us
-// you can buy components and this kit from www.esclabs.in
 //
-// EDISON SCIENCE CORNER - ESCLABS
 // ==================================================
 //
 // HARDWARE
